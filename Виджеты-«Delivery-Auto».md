@@ -30,20 +30,12 @@ delivery_widget_red.css+delivery.locale-ru.js
 
 Для вывода виджета на свой сайт необходимо скопировать и вставить код, приведенный ниже, в разметку Вашего сайта.
 
-`<link rel="stylesheet" href="css/delivery_widget.css" type="text/css" />`
-
-`<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js"></script>`
-
-`<script type="text/javascript" src="js/delivery_widget.js"></script>`
-
-`<script type="text/javascript" src="js/delivery.locale-ru.js"></script>`
-
-`<script type="text/javascript" src="js/printThis.js"></script>`
-
-`<script type="text/javascript">`
-
-	`$(function () { $('#search_receipt').delivery_search_receipt({ type: 'vertical_large' }); });`
-
-`</script>`
-
-`<div id="search_receipt"></div>`
+    <link rel="stylesheet" href="css/delivery_widget.css" type="text/css" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js"></script>
+    <script type="text/javascript" src="js/delivery_widget.js"></script>
+    <script type="text/javascript" src="js/delivery.locale-ru.js"></script>
+    <script type="text/javascript" src="js/printThis.js"></script>
+    <script type="text/javascript">
+        $(function () { $('#search_receipt').delivery_search_receipt({ type: 'vertical_large' }); });
+    </script>
+    <div id="search_receipt"></div>`</pre>
