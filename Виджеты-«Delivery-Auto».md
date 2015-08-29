@@ -135,6 +135,6 @@ delivery_widget_red.css+delivery.locale-ru.js
 * latitude – double долгота координаты. 
 * ip – string ip адрес клиента. Не обязательный параметр, по адресу определяется широта и долгота пользователя.
 
-![Внешний вид виджета](http://s1.sendimage.me/5FLeJBh4.png)
+![Внешний вид виджета](http://s1.sendimage.me/ku27FBhf.png)
 
 Внешний вид виджета.
