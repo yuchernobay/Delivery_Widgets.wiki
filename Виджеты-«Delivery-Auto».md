@@ -41,7 +41,7 @@ delivery_widget_red.css+delivery.locale-ru.js
     <script type="text/javascript">
         $(function () { $('#search_receipt').delivery_search_receipt({ type: 'vertical_large' }); });
     </script>
-    <div id="search_receipt"></div>`</pre>
+    <div id="search_receipt"></div>
 **Передаваемые параметры:**
 
 * Type – string принимает значения vertical_small, horizontal_small, vertical_large, horizontal_large.
