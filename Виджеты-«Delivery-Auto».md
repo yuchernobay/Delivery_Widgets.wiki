@@ -125,7 +125,7 @@ delivery_widget_red.css+delivery.locale-ru.js
             }) 
         });
     </script>
-    <div id="view_tracking"></div>
+    <div id="delivery_map"></div>
 
 **Передаваемые параметры:**
 * width – int ширина карты в пикселях.
