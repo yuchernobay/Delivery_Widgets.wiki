@@ -39,3 +39,17 @@ delivery_widget_red.css+delivery.locale-ru.js
         $(function () { $('#search_receipt').delivery_search_receipt({ type: 'vertical_large' }); });
     </script>
     <div id="search_receipt"></div>`</pre>
+Передаваемые параметры:
+
+Type – string принимает значения vertical_small, horizontal_small, vertical_large, horizontal_large.
+
+В зависимости от переданного параметра меняется внешний вид виджета.
+
+![Передано значение виджета vertical_small](http://s1.sendimage.me/9xsdvBgG.png)
+
+Передано значение виджета vertical_small.
+
+![Передано значение виджета horizontal_small](http://s1.sendimage.me/Dpe1gBgH.png)
+
+Передано значение виджета horizontal_small.
+
