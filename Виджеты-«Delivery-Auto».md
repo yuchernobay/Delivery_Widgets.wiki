@@ -132,7 +132,8 @@ delivery_widget_red.css+delivery.locale-ru.js
 * height – int высота карты в пикселях.
 * count – int количество представительств на карте.
 * longitude – double широта координаты.
-* latitude – double долгота координаты. ip – string ip адрес клиента.
+* latitude – double долгота координаты. 
+* ip – string ip адрес клиента. Не обязательный параметр, по адресу определяется широта и долгота пользователя.
 
 ![Внешний вид виджета](http://s1.sendimage.me/5FLeJBh4.png)
 
