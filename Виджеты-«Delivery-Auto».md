@@ -1,4 +1,3 @@
-# Виджеты «Delivery-Auto»
 ## Информация по установке и использованию
 Для использования виджетов на своем сайте достаточно в нужное место в Html коде Вашего сайта добавить несколько строк кода и подключить нужные библиотеки.
 
@@ -31,4 +30,20 @@ delivery_widget_red.css+delivery.locale-ru.js
 
 Для вывода виджета на свой сайт необходимо скопировать и вставить код, приведенный ниже, в разметку Вашего сайта.
 
-`<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js"></script> <script src="http://www.delivery-auto.com/Scripts/printThis.js"></script> <script src="http://www.delivery-auto.com/Scripts/delivery_widget/delivery_search_receipt.js"></script> <script src="http://www.delivery-auto.com/Scripts/delivery_widget/delivery.locale-ru.js"></script> <link href="http://www.delivery-auto.com/Content/delivery_widget/delivery_widget.css" rel="stylesheet" /> <script type="text/javascript"> $(function () { $('#search_receipt').delivery_search_receipt({ type: 'vertical_small' }); }); </script> <div id="search_receipt"></div>`
+`<link rel="stylesheet" href="css/delivery_widget.css" type="text/css" />`
+
+`<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js"></script>`
+
+`<script type="text/javascript" src="js/delivery_widget.js"></script>`
+
+`<script type="text/javascript" src="js/delivery.locale-ru.js"></script>`
+
+`<script type="text/javascript" src="js/printThis.js"></script>`
+
+`<script type="text/javascript">`
+
+	`$(function () { $('#search_receipt').delivery_search_receipt({ type: 'vertical_large' }); });`
+
+`</script>`
+
+`<div id="search_receipt"></div>`
