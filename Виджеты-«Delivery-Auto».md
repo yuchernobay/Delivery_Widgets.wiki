@@ -138,3 +138,71 @@ delivery_widget_red.css+delivery.locale-ru.js
 ![Внешний вид виджета](http://s1.sendimage.me/ku27FBhf.png)
 
 Внешний вид виджета.
+
+## Виджет «Расчет стоимости доставки»
+Позволяет расчитать стоимость доставки. Предоставляет клиенту выбрать часть параметров доставки, остальные параметры можно передать при инициализации.
+
+    <link rel="stylesheet" href="css/delivery_widget.css" type="text/css" />
+    <script src="http://ajax.googleapis.com/ajax/libs/angularjs/1.4.4/angular.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js"></script>
+    <script type="text/javascript" src="js/delivery_widget.js"></script>
+    <script type="text/javascript" src="js/delivery.locale-ru.js"></script>
+    <script type="text/javascript" src="js/printThis.js"></script>
+    <div id="calculator"></div>
+    <script type="text/javascript">
+    $('#calculator').delivery_calculator({
+        type: 'vertical_large',
+        initial_settings: {
+            citySend: "Харьков",
+            // cityReceive: "Киев",
+            warehouseSend: "ХАРЬКОВ-4 -Барабашова",
+            // warehouseReceive: "КИЕВ-13",
+            currency: "100000000",
+            //isDebug: true,
+            cashOnDelivery: 14500,
+            dateSend: '26.09.2015',
+            InsuranceValue: 10000,
+            descentFromFloor: 5,
+            banDelivery: true,
+            returnDocuments: true,
+            cargo: [
+                { categoryId: 'e9e885b1-e648-e211-ab75-00155d012d0d', count: 1, weight: 40, size: 0.5, isEconom: true },
+                { categoryId: 'ebe885b1-e648-e211-ab75-00155d012d0d', count: 5, weight: 200, size: 2, isEconom: true }
+            ],
+            //cargo_url: "http://www.delivery-auto.com/api/v4/Public/GetWidgetCargoCategory?Id=1",
+            pickup:true 
+        }
+    });
+    </script>
+
+**Передаваемые параметры:**
+* type – (vertical_large, vertical_large) string внешний вид виджета.
+* initial_settings – object параметры по умолчанию.
+* citySend –  string город отправления.
+* cityReceive – string город прибытия.
+* warehouseSend – string склад отправления.
+* warehouseReceive – string склад прибытия.
+* currency – string валюта.
+* isDebug –  bool режим отладки.
+* cashOnDelivery – int сумма наложенного плятежа.
+* dateSend – string дата отправки.
+* InsuranceValue – int заявленная стоимость груза.
+* descentFromFloor – int спуск с этажа.
+* banDelivery –  bool запрет на выдачу.
+* returnDocuments – bool возврат документов.
+* pickup – bool забор груза.
+* cargo – object массив единиц груза. 
+* categoryId –  string Id категории.
+* count – int количество мест.
+* weight – int общий вес грузовых мест, кг.
+* size –  float общий объем грузовых мест.
+* isEconom – bool эконом доставка. 
+* cargo_url – string ссылка на метод, для получения информации о грузе. Должен возвращать json по стрктуре аналогичный массиву cargo.
+
+![Внешний вид виджета](http://s8.hostingkartinok.com/uploads/images/2015/10/271367386eb9296b54ecd9a09ec5e6ea.png)
+
+Внешний вид виджета.
+
+![Результат выполнения](http://s8.hostingkartinok.com/uploads/images/2015/10/b935ed98b8787f3001743660813c33cd.png)
+
+Результат выполнения.
