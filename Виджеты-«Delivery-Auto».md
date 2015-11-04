@@ -60,11 +60,11 @@ delivery_widget_red.css+delivery.locale-ru.js
 
 Передано значение виджета vertical_large.
 
-![Передано значение виджета horizontal_large](http://www.delivery-api.com/Images/6.png)
+![Передано значение виджета horizontal_large](http://www.delivery-api.com/Images/7.png)
 
 Передано значение виджета horizontal_large.
 
-![После ввода квитанции и нажатия на кнопку поиска выводится диалоговое окно](http://www.delivery-api.com/Images/7.png)
+![После ввода квитанции и нажатия на кнопку поиска выводится диалоговое окно](http://www.delivery-api.com/Images/8.png)
 
 После ввода квитанции и нажатия на кнопку поиска выводится диалоговое окно.
 
@@ -86,23 +86,23 @@ delivery_widget_red.css+delivery.locale-ru.js
 
 В зависимости от переданного параметра меняется внешний вид виджета.
 
-![Передано значение виджета vertical_small](http://www.delivery-api.com/Images/8.png)
+![Передано значение виджета vertical_small](http://www.delivery-api.com/Images/9.png)
 
 Передано значение виджета vertical_small.
 
-![Передано значение виджета horizontal_small](http://www.delivery-api.com/Images/9.png)
+![Передано значение виджета horizontal_small](http://www.delivery-api.com/Images/10.png)
 
 Передано значение виджета horizontal_small.
 
-![Передано значение виджета vertical_large](http://www.delivery-api.com/Images/10.png)
+![Передано значение виджета vertical_large](http://www.delivery-api.com/Images/11.png)
 
 Передано значение виджета vertical_large.
 
-![Передано значение виджета horizontal_large.](http://www.delivery-api.com/Images/11.png)
+![Передано значение виджета horizontal_large.](http://www.delivery-api.com/Images/12.png)
 
 Передано значение виджета horizontal_large.
 
-![После ввода квитанции и нажатия на кнопку трекинга выводится диалоговое окно](http://www.delivery-api.com/Images/12.png)
+![После ввода квитанции и нажатия на кнопку трекинга выводится диалоговое окно](http://www.delivery-api.com/Images/13.png)
 
 После ввода квитанции и нажатия на кнопку трекинга выводится диалоговое окно.
 
@@ -135,7 +135,7 @@ delivery_widget_red.css+delivery.locale-ru.js
 * latitude – double долгота координаты. 
 * ip – string ip адрес клиента. Не обязательный параметр, по адресу определяется широта и долгота пользователя.
 
-![Внешний вид виджета](http://www.delivery-api.com/Images/13.png)
+![Внешний вид виджета](http://www.delivery-api.com/Images/14.png)
 
 Внешний вид виджета.
 
@@ -199,10 +199,10 @@ delivery_widget_red.css+delivery.locale-ru.js
 * isEconom – bool эконом доставка. 
 * cargo_url – string ссылка на метод, для получения информации о грузе. Должен возвращать json по стрктуре аналогичный массиву cargo.
 
-![Внешний вид виджета](http://www.delivery-api.com/Images/14.png)
+![Внешний вид виджета](http://www.delivery-api.com/Images/15.png)
 
 Внешний вид виджета.
 
-![Результат выполнения](http://www.delivery-api.com/Images/15.png)
+![Результат выполнения](http://www.delivery-api.com/Images/16.png)
 
 Результат выполнения.
