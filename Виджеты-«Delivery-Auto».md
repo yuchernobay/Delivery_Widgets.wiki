@@ -18,11 +18,11 @@
 
 Пример использования локализации и применение разных стилей:
 
-![delivery_widget.css+delivery.locale-en.js](http://s1.sendimage.me/FVRAABgw.png)
+![delivery_widget.css+delivery.locale-en.js](http://www.delivery-api.com/Images/1.png)
 
 delivery_widget.css+delivery.locale-en.js
 
-![delivery_widget_red.css+delivery.locale-ru.js](http://s1.sendimage.me/6TnRxBgy.png)
+![delivery_widget_red.css+delivery.locale-ru.js](http://www.delivery-api.com/Images/2.png)
 
 delivery_widget_red.css+delivery.locale-ru.js
 
@@ -48,23 +48,23 @@ delivery_widget_red.css+delivery.locale-ru.js
 
 В зависимости от переданного параметра меняется внешний вид виджета.
 
-![Передано значение виджета vertical_small](http://s1.sendimage.me/9xsdvBgG.png)
+![Передано значение виджета vertical_small](http://www.delivery-api.com/Images/3.png)
 
 Передано значение виджета vertical_small.
 
-![Передано значение виджета horizontal_small](http://s1.sendimage.me/Dpe1gBgH.png)
+![Передано значение виджета horizontal_small](http://www.delivery-api.com/Images/4.png)
 
 Передано значение виджета horizontal_small.
 
-![Передано значение виджета vertical_large](http://s1.sendimage.me/k0vQXBgI.png)
+![Передано значение виджета vertical_large](http://www.delivery-api.com/Images/5.png)
 
 Передано значение виджета vertical_large.
 
-![Передано значение виджета horizontal_large](http://s1.sendimage.me/IXMM9BgJ.png)
+![Передано значение виджета horizontal_large](http://www.delivery-api.com/Images/6.png)
 
 Передано значение виджета horizontal_large.
 
-![После ввода квитанции и нажатия на кнопку поиска выводится диалоговое окно](http://s1.sendimage.me/sN7EABhc.png)
+![После ввода квитанции и нажатия на кнопку поиска выводится диалоговое окно](http://www.delivery-api.com/Images/7.png)
 
 После ввода квитанции и нажатия на кнопку поиска выводится диалоговое окно.
 
@@ -86,23 +86,23 @@ delivery_widget_red.css+delivery.locale-ru.js
 
 В зависимости от переданного параметра меняется внешний вид виджета.
 
-![Передано значение виджета vertical_small](http://s1.sendimage.me/YLETZBh0.png)
+![Передано значение виджета vertical_small](http://www.delivery-api.com/Images/8.png)
 
 Передано значение виджета vertical_small.
 
-![Передано значение виджета horizontal_small](http://s1.sendimage.me/Pl4eUBh1.png)
+![Передано значение виджета horizontal_small](http://www.delivery-api.com/Images/9.png)
 
 Передано значение виджета horizontal_small.
 
-![Передано значение виджета vertical_large](http://s1.sendimage.me/QrNb9Bh3.png)
+![Передано значение виджета vertical_large](http://www.delivery-api.com/Images/10.png)
 
 Передано значение виджета vertical_large.
 
-![Передано значение виджета horizontal_large.](http://s1.sendimage.me/45ow2Bh2.png)
+![Передано значение виджета horizontal_large.](http://www.delivery-api.com/Images/11.png)
 
 Передано значение виджета horizontal_large.
 
-![После ввода квитанции и нажатия на кнопку трекинга выводится диалоговое окно](http://s1.sendimage.me/GSvxPBh5.png)
+![После ввода квитанции и нажатия на кнопку трекинга выводится диалоговое окно](http://www.delivery-api.com/Images/12.png)
 
 После ввода квитанции и нажатия на кнопку трекинга выводится диалоговое окно.
 
@@ -135,7 +135,7 @@ delivery_widget_red.css+delivery.locale-ru.js
 * latitude – double долгота координаты. 
 * ip – string ip адрес клиента. Не обязательный параметр, по адресу определяется широта и долгота пользователя.
 
-![Внешний вид виджета](http://s1.sendimage.me/ku27FBhf.png)
+![Внешний вид виджета](http://www.delivery-api.com/Images/13.png)
 
 Внешний вид виджета.
 
@@ -199,10 +199,10 @@ delivery_widget_red.css+delivery.locale-ru.js
 * isEconom – bool эконом доставка. 
 * cargo_url – string ссылка на метод, для получения информации о грузе. Должен возвращать json по стрктуре аналогичный массиву cargo.
 
-![Внешний вид виджета](http://s8.hostingkartinok.com/uploads/images/2015/10/271367386eb9296b54ecd9a09ec5e6ea.png)
+![Внешний вид виджета](http://www.delivery-api.com/Images/14.png)
 
 Внешний вид виджета.
 
-![Результат выполнения](http://s8.hostingkartinok.com/uploads/images/2015/10/b935ed98b8787f3001743660813c33cd.png)
+![Результат выполнения](http://www.delivery-api.com/Images/15.png)
 
 Результат выполнения.
